@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Company</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <img src="images/logo1.png" class="logo">
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">Company</a>
+        <a href="equipment.html">Equipment</a>
+        <a href="project.html">Project</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<h2 class="title">Company Profile</h2>
+
+<div class="card">
+<p>PT Mitra Alam Persada adalah perusahaan kontraktor jasa pertambangan batubara.</p>
+</div>
+
+<div class="card">
+<h4>Vision</h4>
+<p>Being a Reliable Contractor</p>
+</div>
+
+<div class="card">
+<h4>Mission</h4>
+<ul>
+<li>Safety</li>
+<li>Production</li>
+<li>Welfare</li>
+</ul>
+</div>
+
+<!-- ================= ISO SECTION ================= -->
+<h2 class="title">Standarisasi ISO</h2>
+
+<section class="grid">
+
+    <div class="card iso-card" onclick="openISO('iso9001')">
+        <img src="images/iso1.jpg">
+        <h3>ISO 9001:2015</h3>
+    </div>
+
+    <div class="card iso-card" onclick="openISO('iso14001')">
+        <img src="images/iso2.jpg">
+        <h3>ISO 14001:2015</h3>
+    </div>
+
+    <div class="card iso-card" onclick="openISO('iso45001')">
+        <img src="images/iso3.jpg">
+        <h3>ISO 45001:2018</h3>
+    </div>
+
+</section>
+
+<!-- ================= POPUP ================= -->
+<div id="isoModal" class="modal">
+    <div class="modal-content">
+        <span class="close" onclick="closeISO()">&times;</span>
+
+        <h2 id="iso-title"></h2>
+        <p id="iso-text"></p>
+    </div>
+</div>
+
+<!-- ================= FOOTER ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <img src="images/logo1.png" class="footer-logo">
+            <h3>PT Mitra Alam Persada</h3>
+            <p>Reliable Mining Contractor</p>
+        </div>
+
+        <div class="footer-box">
+            <h4>Contact</h4>
+            <p>📍 Surabaya</p>
+            <p>📧 info@mitraalam.com</p>
+            <p>📞 021-7392184</p>
+        </div>
+
+        <div class="footer-box">
+            <h4>Navigation</h4>
+            <ul class="footer-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Company</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="project.html">Project</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Follow Us</h4>
+
+            <a href="https://www.linkedin.com/company/mitra-alam-persada/"
+               target="_blank"
+               class="social-link">
+                LinkedIn
+            </a>
+
+        </div>
+
+    </div>
+
+    <p class="copyright">© 2026 PT Mitra Alam Persada</p>
+
+</footer>
+
+<!-- ================= JAVASCRIPT ================= -->
+<script>
+
+function openISO(type){
+
+    let title = "";
+    let text = "";
+
+    if(type === "iso9001"){
+        title = "ISO 9001:2015 - Quality Management";
+        text = "Standar ini memastikan perusahaan memberikan layanan berkualitas dan konsisten kepada pelanggan.";
+    }
+
+    if(type === "iso14001"){
+        title = "ISO 14001:2015 - Environmental Management";
+        text = "Standar ini mengatur pengelolaan lingkungan agar dampak operasional lebih ramah lingkungan.";
+    }
+
+    if(type === "iso45001"){
+        title = "ISO 45001:2018 - Safety Management";
+        text = "Standar ini menjaga keselamatan dan kesehatan kerja agar lingkungan kerja lebih aman.";
+    }
+
+    document.getElementById("iso-title").innerText = title;
+    document.getElementById("iso-text").innerText = text;
+
+    document.getElementById("isoModal").style.display = "flex";
+}
+
+function closeISO(){
+    document.getElementById("isoModal").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>

@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PT Mitra Alam Persada</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="header">
+    <div class="logo-box">
+        <img src="images/logo1.png" class="logo">
+    </div>
+
+    <nav class="navbar">
+        <a href="index.html">Home</a>
+        <a href="about.html">Company</a>
+        <a href="equipment.html">Equipment</a>
+        <a href="project.html">Project</a>
+        <a href="contact.html">Contact</a>
+    </nav>
+</header>
+
+<!-- ================= HERO ================= -->
+<section class="hero">
+    <h1 class="hero-title">PT MITRA ALAM PERSADA</h1>
+    <p class="hero-desc">
+        Mining Services including Overburden Removal, Coal Getting, Coal Hauling, Heavy Equipment Rental
+    </p>
+</section>
+
+<!-- ================= GRID (TAMBAH CLICK) ================= -->
+<section class="grid">
+
+    <div class="card" onclick="openHome('overburden')">
+        <img src="images/SATU.jpg">
+        <h3>Overburden Removal</h3>
+    </div>
+
+    <div class="card" onclick="openHome('equipment')">
+        <img src="images/HeavyEquipmentRental.jpg">
+        <h3>Heavy Equipment Rental</h3>
+    </div>
+
+    <div class="card" onclick="openHome('hauling')">
+        <img src="images/CoalHouling.jpg">
+        <h3>Coal Hauling</h3>
+    </div>
+
+    <div class="card" onclick="openHome('road')">
+        <img src="images/RoadMaintenance.jpg">
+        <h3>Road Maintenance</h3>
+    </div>
+
+    <div class="card" onclick="openHome('drilling')">
+        <img src="images/DrillingActivity.jpg">
+        <h3>Drilling Activity</h3>
+    </div>
+
+    <div class="card" onclick="openHome('prep')">
+        <img src="images/DrillingAreaPreparation.jpg">
+        <h3>Drilling Area Preparation</h3>
+    </div>
+
+</section>
+
+<!-- ================= POPUP ================= -->
+<div id="homeModal" class="modal">
+    <div class="modal-content">
+
+        <span class="close" onclick="closeHome()">&times;</span>
+
+        <h2 id="home-title"></h2>
+        <p id="home-text"></p>
+
+    </div>
+</div>
+
+<!-- ================= FOOTER (TETAP) ================= -->
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-box">
+            <img src="images/logo1.png" class="footer-logo">
+            <h3>PT Mitra Alam Persada</h3>
+            <p>Reliable Mining Contractor</p>
+        </div>
+
+        <div class="footer-box">
+            <h4>Contact</h4>
+            <p>📍 Jl. Jemursari Sel. I No.18, Surabaya</p>
+            <p>📧 info@mitraalam.com</p>
+            <p>📞 (021) 7392184</p>
+        </div>
+
+        <div class="footer-box">
+            <h4>Navigation</h4>
+            <ul class="footer-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">Company</a></li>
+                <li><a href="equipment.html">Equipment</a></li>
+                <li><a href="project.html">Project</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+
+        <div class="footer-box">
+            <h4>Follow Us</h4>
+
+            <a href="https://www.linkedin.com/company/mitra-alam-persada/"
+               target="_blank"
+               class="social-link linkedin">
+
+                <img src="images/linkedin.png" class="sosmed">
+                LinkedIn
+            </a>
+
+        </div>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 PT Mitra Alam Persada
+    </p>
+
+</footer>
+
+<!-- ================= SCRIPT ================= -->
+<script>
+
+function openHome(type){
+
+    let title = "";
+    let text = "";
+
+    if(type === "overburden"){
+        title = "Overburden Removal";
+        text = "Proses pengupasan lapisan tanah penutup untuk membuka area tambang batubara.";
+    }
+
+    if(type === "equipment"){
+        title = "Heavy Equipment Rental";
+        text = "Penyediaan alat berat seperti excavator, dump truck, dan bulldozer untuk operasional tambang.";
+    }
+
+    if(type === "hauling"){
+        title = "Coal Hauling";
+        text = "Pengangkutan batubara dari pit ke stockpile atau pelabuhan.";
+    }
+
+    if(type === "road"){
+        title = "Road Maintenance";
+        text = "Perawatan jalan tambang agar tetap aman dan lancar untuk operasional kendaraan berat.";
+    }
+
+    if(type === "drilling"){
+        title = "Drilling Activity";
+        text = "Kegiatan pengeboran untuk eksplorasi dan persiapan blasting tambang.";
+    }
+
+    if(type === "prep"){
+        title = "Drilling Area Preparation";
+        text = "Persiapan area pengeboran sebelum kegiatan drilling dilakukan.";
+    }
+
+    document.getElementById("home-title").innerText = title;
+    document.getElementById("home-text").innerText = text;
+
+    document.getElementById("homeModal").style.display = "flex";
+}
+
+function closeHome(){
+    document.getElementById("homeModal").style.display = "none";
+}
+
+</script>
+
+</body>
+</html>
